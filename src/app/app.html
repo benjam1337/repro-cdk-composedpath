@@ -1,0 +1,17 @@
+<main style="padding: 40px; max-width: 400px">
+  <h1>composedPath × event replay repro</h1>
+  <p>
+    Hydration is artificially delayed by 5 seconds (see <code>src/main.ts</code>).
+    Click on the select below <strong>before</strong> the "hydrated" message
+    appears in the console, then watch the console once hydration completes:
+    <code>Error: `composedPath` called during event replay.</code>
+  </p>
+  <mat-form-field appearance="outline" style="width: 100%">
+    <mat-label>Country</mat-label>
+    <mat-select>
+      <mat-option value="fr">France</mat-option>
+      <mat-option value="be">Belgium</mat-option>
+      <mat-option value="ch">Switzerland</mat-option>
+    </mat-select>
+  </mat-form-field>
+</main>
